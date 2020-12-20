@@ -1,0 +1,1 @@
+The NPN transistors are used to turn off the backlight of the LED in LCD module.
