@@ -11,7 +11,7 @@
 > Python callbacks, events & threading
 
 ### HW Layout and connections  
-<img src="./graphics/RPi%20IR.png" alt="RPi IR LCD Layout">
+<img src="https://github.com/etfovac/rpi_lcd/blob/master/graphics/RPi%20IR.png" alt="RPi IR LCD Layout">
 
 ### Table of Contents (Wiki)
 [Wiki Home](https://github.com/etfovac/rpi_lcd/wiki)  
