@@ -8,3 +8,5 @@ https://learn.adafruit.com/drive-a-16x2-lcd-directly-with-a-raspberry-pi/python-
 https://bogotobogo.com/python/Multithread/python_multithreading_Event_Objects_between_Threads.php  
 https://pypi.org/project/pynput/  
 https://components101.com/transistors/bc548-npn-transistor  
+https://www.raspberrypi-spy.co.uk/2018/11/raspberry-pi-7-segment-led-display-module-using-python/  
+https://www.youtube.com/watch?v=OA_pSU3xN5w&ab_channel=MSDGurukul  
