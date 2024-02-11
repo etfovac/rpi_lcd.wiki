@@ -12,3 +12,6 @@ https://www.raspberrypi-spy.co.uk/2018/11/raspberry-pi-7-segment-led-display-mod
 https://www.youtube.com/watch?v=OA_pSU3xN5w&ab_channel=MSDGurukul  
 https://electrosome.com/temperature-sensor/ds18b20-datasheet/  
 https://electrosome.com/ds18b20-sensor-raspberry-pi-python/  
+
+for layout pics:
+https://github.com/fritzing/fritzing-app
