@@ -14,4 +14,5 @@ https://electrosome.com/temperature-sensor/ds18b20-datasheet/
 https://electrosome.com/ds18b20-sensor-raspberry-pi-python/  
 
 for layout pics:
-https://github.com/fritzing/fritzing-app
+https://github.com/fritzing/fritzing-app  
+
